@@ -55,9 +55,3 @@ if (isOnline) {
 }
 
 
-let sisOnline = false;
-if (isOnline) {
-  console.log("Connected");
-} else {
-  console.log("Offline");
-}
